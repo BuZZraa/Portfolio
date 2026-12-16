@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 66 48" role="img" aria-label="PB logo">
+  <text x="4" y="35"
+        font-family="Poppins, Arial, Helvetica, sans-serif"
+        font-size="36" font-weight="700" letter-spacing="-2"
+        fill="#F4F4F5">PB</text>
+  <circle cx="61" cy="33" r="4" fill="#C8F65D"/>
+</svg>

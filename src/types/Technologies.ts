@@ -1,0 +1,15 @@
+export const technologies = [
+  "HTML",
+  "CSS",
+  "JavaScript",
+  "React",
+  "Node.js",
+  "Express",
+  "MongoDB",
+  "Mongoose",
+  "Docker",
+  "AWS",
+  "Git",
+  "GitHub",
+  "Github Actions",
+];
