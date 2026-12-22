@@ -39,10 +39,10 @@ function Hero() {
         <div className="flex flex-col gap-8 lg:w-1/2">
           <Pill label="Open to work · Shifting to Cloud" showDot />
           <div className="flex flex-col gap-2">
-            <p className="text-white/60 uppercase font-mono tracking-widest text-xl font-extralight">
+            <h1 className="text-white/60 uppercase font-mono tracking-widest text-xl font-extralight">
               Prashant Bajracharya
-            </p>
-            <h1 className="font-medium text-4xl sm:text-6xl">
+            </h1>
+            <p className="font-medium text-4xl sm:text-6xl">
               {role}
               <span
                 aria-hidden="true"
@@ -50,7 +50,7 @@ function Hero() {
               >
                 _
               </span>
-            </h1>{" "}
+            </p>{" "}
           </div>
 
           <div className="flex flex-col gap-6">
@@ -133,7 +133,7 @@ function Hero() {
               {`const developer = {
   name: "Prashant Bajracharya",
   role: "Full-Stack Developer",
-  stack: ["MongoDB", "ExpressJS", "ReactJS","NodeJS", "TypeScript"],
+  stack: ["MongoDB", "ExpressJS", "ReactJS", "NodeJS", "TypeScript"],
   learning: "Cloud & DevOps",
   lookingFor: "Junior Cloud Engineer / Junior DevOps Engineer",
   status: "Available"
